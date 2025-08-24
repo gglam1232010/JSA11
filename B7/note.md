@@ -1,0 +1,5 @@
+- Repo : kho chứa dữ liệu
+- clone : tạo 1 bản sao của kho mã nguồn .
+- comit : mỗi lần thay đổi mã nguồn, cần comit lại để lưu lại bài hiện tại
+- push ;đẩy mã nguồn lên git
+- pull : lấy code commit từ trên git về máy
